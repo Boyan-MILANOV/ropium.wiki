@@ -47,7 +47,7 @@ Examples:
 
 Exploit mode
 ===============
-Once you loaded a binary, you can use the **exploit** mode to do more 'high-level' operations. The **exploit** mode offers several commands: **sheklcode**, **call**, **syscall**, and **pwn**.  
+Once you loaded a binary, you can use the **exploit** mode to do more 'high-level' operations. The **exploit** mode offers several commands: **shellcode**, **call**, **syscall**, and **pwn**.  
 
 'call' and 'syscall' commands
 -----------------------------
